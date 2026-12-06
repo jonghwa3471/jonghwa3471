@@ -99,16 +99,21 @@ Sunday                   115 commits         █░░░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-No Activity Tracked This Week
+JavaScript               6 mins              ███████████████░░░░░░░░░░   60.77 % 
+Python                   2 mins              █████░░░░░░░░░░░░░░░░░░░░   19.57 % 
+JSON                     2 mins              █████░░░░░░░░░░░░░░░░░░░░   18.93 % 
+Bash                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.73 % 
 
 🔥 Editors: 
-No Activity Tracked This Week
+VS Code                  8 mins              ████████████████████░░░░░   80.43 % 
+Cursor                   2 mins              █████░░░░░░░░░░░░░░░░░░░░   19.57 % 
 
 🐱‍💻 Projects: 
-No Activity Tracked This Week
+web-full-stack           8 mins              ████████████████████░░░░░   80.43 % 
+fullstack-gpt            2 mins              █████░░░░░░░░░░░░░░░░░░░░   19.57 % 
 
 💻 Operating System: 
-No Activity Tracked This Week
+Mac                      11 mins             █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -130,6 +135,6 @@ Jupyter Notebook         1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 05/12/2026 01:15:19 UTC
+ Last Updated on 06/12/2026 00:27:47 UTC
 <!--END_SECTION:waka-->
 </div>
