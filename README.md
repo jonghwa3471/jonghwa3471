@@ -70,7 +70,7 @@
 ![footer](https://capsule-render.vercel.app/api?type=waving&color=auto&height=100&section=footer)
 
 <!--START_SECTION:waka-->
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-164%20hrs%2048%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-165%20hrs%2015%20mins-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-933.51%20thousand%20lines%20of%20code-blue?style=flat)
 
@@ -99,42 +99,42 @@ Sunday                   115 commits         █░░░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Other                    55 mins             ██████████████░░░░░░░░░░░   56.24 % 
-TypeScript               35 mins             █████████░░░░░░░░░░░░░░░░   35.92 % 
-CSS                      7 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   07.65 % 
-JavaScript               0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.16 % 
-TSConfig                 0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.03 % 
+Other                    1 hr 19 mins        ██████████████░░░░░░░░░░░   54.35 % 
+TypeScript               59 mins             ██████████░░░░░░░░░░░░░░░   40.34 % 
+CSS                      7 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   05.18 % 
+JavaScript               0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.11 % 
+TSConfig                 0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.02 % 
 
 🔥 Editors: 
-Cursor                   1 hr 39 mins        █████████████████████████   100.00 % 
+Cursor                   2 hrs 26 mins       █████████████████████████   100.00 % 
 
 🐱‍💻 Projects: 
-new-chat-2               55 mins             ██████████████░░░░░░░░░░░   56.24 % 
-wemake                   43 mins             ███████████░░░░░░░░░░░░░░   43.76 % 
+new-chat-2               1 hr 19 mins        ██████████████░░░░░░░░░░░   54.35 % 
+wemake                   1 hr 6 mins         ███████████░░░░░░░░░░░░░░   45.65 % 
 
 💻 Operating System: 
-Mac                      1 hr 39 mins        █████████████████████████   100.00 % 
+Mac                      2 hrs 26 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 1 hr (60.55%)
+⏱ AI Coding Time: 1 hr 26 mins (58.77%)
 
-✍️ 0 lines written by AI, 0 lines written by hand (0% AI-written)
+✍️ 0 lines written by AI, 1 lines written by hand (0.0% AI-written)
 
-🔤 120,286 Input Tokens, 10,761 Output Tokens
+🔤 276,673 Input Tokens, 15,761 Output Tokens
 
-💵 $1.96 Estimated AI Cost This Week
+💵 $3.81 Estimated AI Cost This Week
 
-🧠 2 AI Sessions, 22 AI Prompts
+🧠 3 AI Sessions, 35 AI Prompts
 
 GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 0% of written lines came from AI
-📝 Concise Prompter — average 69 characters per prompt
-🔁 Iterative Prompter — average 11 prompts per session
+🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
+📝 Concise Prompter — average 92 characters per prompt
+🔁 Iterative Prompter — average 12 prompts per session
 🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
 ```
 
@@ -151,6 +151,6 @@ Jupyter Notebook         1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 20/12/2026 21:52:42 UTC
+ Last Updated on 22/12/2026 00:58:43 UTC
 <!--END_SECTION:waka-->
 </div>
