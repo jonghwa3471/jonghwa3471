@@ -70,7 +70,7 @@
 ![footer](https://capsule-render.vercel.app/api?type=waving&color=auto&height=100&section=footer)
 
 <!--START_SECTION:waka-->
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-165%20hrs%2015%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-166%20hrs%2042%20mins-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-933.51%20thousand%20lines%20of%20code-blue?style=flat)
 
@@ -99,40 +99,40 @@ Sunday                   115 commits         █░░░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Other                    1 hr 29 mins        █████████████░░░░░░░░░░░░   52.86 % 
-TypeScript               1 hr 19 mins        ████████████░░░░░░░░░░░░░   47.14 % 
+Other                    1 hr 25 mins        ██████████████░░░░░░░░░░░   56.84 % 
+TypeScript               1 hr 4 mins         ███████████░░░░░░░░░░░░░░   43.16 % 
 
 🔥 Editors: 
-Cursor                   2 hrs 48 mins       █████████████████████████   100.00 % 
+Cursor                   2 hrs 30 mins       █████████████████████████   100.00 % 
 
 🐱‍💻 Projects: 
-wemake                   1 hr 19 mins        ████████████░░░░░░░░░░░░░   47.14 % 
-new-chat-2               1 hr 17 mins        ███████████░░░░░░░░░░░░░░   45.69 % 
-jonghwa-uk-https-jonghwa-12 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.17 % 
+new-chat-2               1 hr 13 mins        ████████████░░░░░░░░░░░░░   48.79 % 
+wemake                   1 hr 4 mins         ███████████░░░░░░░░░░░░░░   43.16 % 
+jonghwa-uk-https-jonghwa-12 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.05 % 
 
 💻 Operating System: 
-Mac                      2 hrs 48 mins       █████████████████████████   100.00 % 
+Mac                      2 hrs 30 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 1 hr 58 mins (69.94%)
+⏱ AI Coding Time: 1 hr 53 mins (75.14%)
 
 ✍️ 0 lines written by AI, 2 lines written by hand (0.0% AI-written)
 
-🔤 450,823 Input Tokens, 13,956 Output Tokens
+🔤 388,264 Input Tokens, 11,428 Output Tokens
 
-💵 $5.53 Estimated AI Cost This Week
+💵 $4.76 Estimated AI Cost This Week
 
-🧠 4 AI Sessions, 28 AI Prompts
+🧠 3 AI Sessions, 23 AI Prompts
 
 GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
-📝 Concise Prompter — average 162 characters per prompt
-🔁 Iterative Prompter — average 7 prompts per session
+📝 Concise Prompter — average 187 characters per prompt
+🔁 Iterative Prompter — average 8 prompts per session
 🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
 ```
 
@@ -149,6 +149,6 @@ Jupyter Notebook         1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 24/12/2026 23:11:35 UTC
+ Last Updated on 25/12/2026 23:10:21 UTC
 <!--END_SECTION:waka-->
 </div>
