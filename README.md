@@ -99,40 +99,40 @@ Sunday                   115 commits         █░░░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Other                    1 hr 25 mins        ██████████████░░░░░░░░░░░   56.84 % 
-TypeScript               1 hr 4 mins         ███████████░░░░░░░░░░░░░░   43.16 % 
+Other                    1 hr 1 min          ███████████████░░░░░░░░░░   59.81 % 
+TypeScript               41 mins             ██████████░░░░░░░░░░░░░░░   40.19 % 
 
 🔥 Editors: 
-Cursor                   2 hrs 30 mins       █████████████████████████   100.00 % 
+Cursor                   1 hr 43 mins        █████████████████████████   100.00 % 
 
 🐱‍💻 Projects: 
-new-chat-2               1 hr 13 mins        ████████████░░░░░░░░░░░░░   48.79 % 
-wemake                   1 hr 4 mins         ███████████░░░░░░░░░░░░░░   43.16 % 
-jonghwa-uk-https-jonghwa-12 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.05 % 
+new-chat-2               49 mins             ████████████░░░░░░░░░░░░░   48.07 % 
+wemake                   41 mins             ██████████░░░░░░░░░░░░░░░   40.19 % 
+jonghwa-uk-https-jonghwa-12 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.74 % 
 
 💻 Operating System: 
-Mac                      2 hrs 30 mins       █████████████████████████   100.00 % 
+Mac                      1 hr 43 mins        █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 1 hr 53 mins (75.14%)
+⏱ AI Coding Time: 1 hr 26 mins (84.37%)
 
-✍️ 0 lines written by AI, 2 lines written by hand (0.0% AI-written)
+✍️ 0 lines written by AI, 1 lines written by hand (0.0% AI-written)
 
-🔤 388,264 Input Tokens, 11,428 Output Tokens
+🔤 231,877 Input Tokens, 6,428 Output Tokens
 
-💵 $4.76 Estimated AI Cost This Week
+💵 $2.91 Estimated AI Cost This Week
 
-🧠 3 AI Sessions, 23 AI Prompts
+🧠 2 AI Sessions, 10 AI Prompts
 
 GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
-📝 Concise Prompter — average 187 characters per prompt
-🔁 Iterative Prompter — average 8 prompts per session
+📝 Concise Prompter — average 260 characters per prompt
+🔁 Iterative Prompter — average 5 prompts per session
 🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
 ```
 
@@ -149,6 +149,6 @@ Jupyter Notebook         1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 27/12/2026 22:36:01 UTC
+ Last Updated on 29/12/2026 02:03:44 UTC
 <!--END_SECTION:waka-->
 </div>
