@@ -99,41 +99,22 @@ Sunday                   115 commits         █░░░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Other                    1 hr 1 min          ███████████████░░░░░░░░░░   59.81 % 
-TypeScript               41 mins             ██████████░░░░░░░░░░░░░░░   40.19 % 
+No Activity Tracked This Week
 
 🔥 Editors: 
-Cursor                   1 hr 43 mins        █████████████████████████   100.00 % 
+No Activity Tracked This Week
 
 🐱‍💻 Projects: 
-new-chat-2               49 mins             ████████████░░░░░░░░░░░░░   48.07 % 
-wemake                   41 mins             ██████████░░░░░░░░░░░░░░░   40.19 % 
-jonghwa-uk-https-jonghwa-12 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.74 % 
+No Activity Tracked This Week
 
 💻 Operating System: 
-Mac                      1 hr 43 mins        █████████████████████████   100.00 % 
+No Activity Tracked This Week
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 1 hr 26 mins (84.37%)
-
-✍️ 0 lines written by AI, 1 lines written by hand (0.0% AI-written)
-
-🔤 231,877 Input Tokens, 6,428 Output Tokens
-
-💵 $2.91 Estimated AI Cost This Week
-
-🧠 2 AI Sessions, 10 AI Prompts
-
-GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-
-🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
-📝 Concise Prompter — average 260 characters per prompt
-🔁 Iterative Prompter — average 5 prompts per session
-🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
+No AI Coding Activity Tracked This Week
 ```
 
 **I Mostly Code in TypeScript** 
@@ -149,6 +130,6 @@ Jupyter Notebook         1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 30/12/2026 23:55:26 UTC
+ Last Updated on 31/12/2026 23:52:34 UTC
 <!--END_SECTION:waka-->
 </div>
